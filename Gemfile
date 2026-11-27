@@ -18,7 +18,7 @@ git_source(:gitlab) { |repo_name| "https://gitlab.com/#{repo_name}" }
 # Include dependencies from activerecord-transactionable.gemspec
 gemspec
 
-gem "kettle-family", "~> 1.3", ">= 1.3.45"
+gem "kettle-family", "~> 1.3", ">= 1.3.52"
 
 # Local workspace dependency wiring for *_local.gemfile overrides
 gem "nomono", "~> 1.1", ">= 1.1.18", require: false # ruby >= 3.2.0
@@ -34,12 +34,9 @@ gem "nomono", "~> 1.1", ">= 1.1.18", require: false # ruby >= 3.2.0
 # (env-switched: STRUCTUREDMERGE_DEV=/path/to/structuredmerge/ruby/gems for local paths)
 
 eval_gemfile "gemfiles/modular/templating.gemfile" if
-# kettle-jem:freeze
 # Default local test bundle
 eval_gemfile "gemfiles/modular/activerecord_support_modern.gemfile"
-# GHSA-8474-xrp6-wh69: DoS in Active Support safe_constantize; no 7.2.x patch, fixed in 8.0.5.2 / 8.1.4.1
-gem "activerecord", "~> 8.1", ">= 8.1.4.1"
-# kettle-jem:unfreeze
+gem "activerecord", "~> 7.2"
 
 ENV.fetch("K_JEM_TEMPLATING", "false").casecmp("true").zero? ||
   ENV.fetch("STRUCTUREDMERGE_DEV", "false").casecmp("false") != 0 ||
