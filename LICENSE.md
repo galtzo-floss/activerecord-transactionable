@@ -7,5 +7,5 @@ Choose the option that best fits your use case:
 
 ## Copyright Notice
 
-- Copyright (c) 2016-2018, 2021, 2024, 2026 Peter H. Boling
+- Copyright (c) 2016-2021, 2024, 2026 Peter H. Boling
 - Copyright (c) 2024-2025 Annibelle Boling
