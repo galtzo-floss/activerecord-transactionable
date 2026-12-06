@@ -76,9 +76,47 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="changed">Changed</h3>
 
+<ul>
+  <li>[kc] kettle-jem/template: updated 49 project files since the last release:
+    <ul>
+      <li>code and tests (1)</li>
+      <li>configuration (1)</li>
+      <li>dependencies (14)</li>
+      <li>documentation (3)</li>
+      <li>other (8)</li>
+      <li>workflows (22)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</li>
+  <li>
+    <p>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261204-001 - Documented the <code>autoload</code> library-loading<br>
+convention and the <code>kettle-jem</code>-managed <code>version.rb</code> <code>require_relative</code> exception in <code>AGENTS.md</code>.</p>
+  </li>
+  <li>kettle-jem-template-20261204-002 - Gated the <code>AGENTS.md</code> <code>autoload</code> loading<br>
+guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending eager <code>require_relative</code> (<code>require</code> on <code>&lt; 1.9.2</code>) for multi-threaded <code>&lt; 3.2</code> or TruffleRuby libraries.</li>
+</ul>
+
 <h3 id="deprecated">Deprecated</h3>
 
 <h3 id="removed">Removed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</li>
+</ul>
 
 <h3 id="fixed">Fixed</h3>
 

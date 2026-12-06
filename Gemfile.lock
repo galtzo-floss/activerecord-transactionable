@@ -18,22 +18,22 @@ PATH
 GEM
   remote: https://gem.coop/
   specs:
-    activemodel (7.2.3)
-      activesupport (= 7.2.3)
-    activerecord (7.2.3)
-      activemodel (= 7.2.3)
-      activesupport (= 7.2.3)
+    activemodel (7.2.4)
+      activesupport (= 7.2.4)
+    activerecord (7.2.4)
+      activemodel (= 7.2.4)
+      activesupport (= 7.2.4)
       timeout (>= 0.4.0)
-    activesupport (7.2.3)
+    activesupport (7.2.4)
       base64
       benchmark (>= 0.3)
       bigdecimal
       concurrent-ruby (~> 1.0, >= 1.3.1)
-      connection_pool (>= 2.2.5)
+      connection_pool (>= 2.2.5, < 3)
       drb
       i18n (>= 1.6, < 2)
       logger (>= 1.4.2)
-      minitest (>= 5.1)
+      minitest (>= 5.1, < 6)
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
     addressable (2.10.0)
@@ -110,7 +110,7 @@ GEM
       erb
       mister_bin (~> 0.7)
     concurrent-ruby (1.3.8)
-    connection_pool (3.0.3)
+    connection_pool (2.5.5)
     date (3.6.0)
     debug (1.11.1)
       irb (~> 1.10)
@@ -268,9 +268,7 @@ GEM
       simplecov-rcov (~> 0.3, >= 0.3.7)
       simplecov_lcov_formatter (~> 0.9, >= 0.9.0)
       version_gem (~> 1.1, >= 1.1.17)
-    kettle-sponsors (2.0.3)
-      ast-crispr (>= 7.1.22, < 9)
-      ast-crispr-markdown-markly (>= 7.1.22, < 9)
+    kettle-sponsors (1.0.0)
       version_gem (~> 1.1, >= 1.1.17)
     kettle-test (2.0.33)
       appraisal2 (~> 3.0, >= 3.0.6)
@@ -304,9 +302,7 @@ GEM
       markly (~> 0.9)
       version_gem (~> 1.1, >= 1.1.17)
     mini_portile2 (2.8.9)
-    minitest (6.1.0)
-      drb (~> 2.0)
-      prism (>= 1.5, < 3)
+    minitest (5.27.0)
     mister_bin (0.9.0)
       colsole (~> 1.0.0)
       docopt_ng (~> 0.7.1)
@@ -670,7 +666,7 @@ DEPENDENCIES
   addressable (>= 2.10.0, < 3)
   anonymous_loader (~> 0.1, >= 0.1.5)
   appraisal2 (~> 3.2, >= 3.2.8)
-  appraisal2-rubocop (~> 1.0, >= 1.0.7)
+  appraisal2-rubocop (~> 1.0, >= 1.0.6)
   benchmark (~> 0.5, >= 0.5.0)
   bigdecimal (>= 1)
   bundler-audit (~> 0.9.3)
@@ -681,18 +677,18 @@ DEPENDENCIES
   gem_bench (~> 2.0, >= 2.0.6)
   gitmoji-regex (~> 2.0, >= 2.0.17)
   irb (~> 1.17)
-  kettle-changelog (~> 1.0, >= 1.0.27)
+  kettle-changelog (~> 1.0, >= 1.0.26)
   kettle-dev (~> 3.1, >= 3.1.43)
-  kettle-drift (~> 1.0, >= 1.0.23)
-  kettle-family (~> 1.3, >= 1.3.72)
-  kettle-jem (>= 7.1.28, < 9)
-  kettle-soup-cover (~> 3.0, >= 3.0.20)
-  kettle-sponsors (~> 2.0, >= 2.0.3)
+  kettle-drift (~> 1.0, >= 1.0.22)
+  kettle-family (~> 1.3, >= 1.3.64)
+  kettle-jem (~> 8.0, >= 8.0.0)
+  kettle-soup-cover (~> 3.0, >= 3.0.19)
+  kettle-sponsors (~> 1.0, >= 1.0.0)
   kettle-test (~> 2.0, >= 2.0.33)
   kramdown (~> 2.4)
   kramdown-parser-gfm (~> 1.1)
   mutex_m (~> 0.2)
-  nomono (~> 1.1, >= 1.1.23)
+  nomono (~> 1.1, >= 1.1.22)
   ostruct (~> 0.6, >= 0.6.1)
   rake (>= 13.1)
   rbs (>= 4.2.0)
@@ -728,10 +724,10 @@ DEPENDENCIES
   yard-yaml (~> 0.2, >= 0.2.6)
 
 CHECKSUMS
-  activemodel (7.2.3) sha256=bbaf66aeb93212e98ebf6ab900f8290f9a831645f0b235427f5acf0e074739db
-  activerecord (7.2.3) sha256=6facb7478ceb5f6baa9f0647daa50b4a3a43934997900f0011e6c667ff41a0d7
+  activemodel (7.2.4) sha256=c6a2f2290fdf8728b596fba1fc528e65852c6e015ccc385ddf0f93c455588773
+  activerecord (7.2.4) sha256=b3549deb6a4c469e0cb652194cf566b6010f1f1796404b4213d8b47469d411e5
   activerecord-transactionable (3.0.5)
-  activesupport (7.2.3) sha256=5675c9770dac93e371412684249f9dc3c8cec104efd0624362a520ae685c7b10
+  activesupport (7.2.4) sha256=b97027b31e111675dba67b86edcd589acc25a0dddf8eecacca18d33a703a0788
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
   anonymous_loader (0.1.5) sha256=c96a4a1b5f49f320037fae63e931ac15b3823686e4f0ee6f24f75a0ade4227cb
   ansi (1.6.1) sha256=0465a830a375a15f513096d7bbc1ff9fd49e5db94b6c598e5c25e63d1f3e55a9
@@ -763,7 +759,7 @@ CHECKSUMS
   command_kit-completion (0.3.0) sha256=d9c498555125bcdd0c9d869f2a64a25a2f0205102a7f28c81c7937ae633ea737
   completely (0.8.0) sha256=e493cd5d84805f47917a41f277ecbfe5f35363bed670be5a957d3acaed8c6c5e
   concurrent-ruby (1.3.8) sha256=b2f1be836e968ccc78ccfce277ea79c72a88633f22306782c16ff23fb415d1e1
-  connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
+  connection_pool (2.5.5) sha256=e54ff92855753df1fd7c59fa04a398833355f27dd14c074f8c83a05f72a716ad
   date (3.6.0) sha256=18ac945c4e24ebd93534f8eab8c2fd8c5604b3e977105b3798d62a1e8d27b580
   debug (1.11.1) sha256=2e0b0ac6119f2207a6f8ac7d4a73ca8eb4e440f64da0a3136c30343146e952b6
   delegate (0.7.0) sha256=058f1193d20bed3dbff99a2158564e3d397e808809fea4e9b256ad22bd9ea805
@@ -801,7 +797,7 @@ CHECKSUMS
   kettle-ndjson (0.1.28) sha256=913c90482db22c00bf29e566decf8547a76b6328e858a30d2646281a549abcf0
   kettle-rb (0.1.25) sha256=a4c9a8846ed4716ab72050c834a6fd78209163cb9168ba5102b255f66fdad941
   kettle-soup-cover (3.0.20) sha256=9b3d5462244251fe6aa9a15ac5273f5b964808e0fc5c8378272e84ca169a4b9a
-  kettle-sponsors (2.0.3) sha256=0e3db7a0aa34bb8a5697f5ce6eda65994fd12ebc7536abcfce5a2bd2f4461a10
+  kettle-sponsors (1.0.0) sha256=a7af0077a1846e14cd0281ebda3d4ac1716823d09ec085a1e47438407b261991
   kettle-test (2.0.33) sha256=02f5bf84378cbaf0d4c6eec5c62347202184b30032456224522618e2d2e482c1
   kettle-wash (0.1.18) sha256=1f303aef4648543e873f401f322913373a2bf643aa2f8287bc118531f6b91cb1
   kramdown (2.6.1) sha256=fbef3479b69c875aacb118dde77a40d6cc3a91e2c1d505a4c3f3f9e92d142641
@@ -813,7 +809,7 @@ CHECKSUMS
   markly (0.19.0) sha256=cd2c0e86eaf3660ed2a3a94104877f8bd41adda78e7c295c017d03de0d4044ca
   markly-merge (8.0.0) sha256=babc06d145cf5670aab30398cafde2b4ef0e4767f218d92b4e198babb3ae170c
   mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
-  minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
+  minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
   mister_bin (0.9.0) sha256=624fe401db4faf1978e84c17e0b320827697a13a6cba4fe656001269079be7d3
   mutex_m (0.3.0) sha256=cfcb04ac16b69c4813777022fdceda24e9f798e48092a2b817eb4c0a782b0751
   nokogiri (1.19.7) sha256=abe94507c54cb18f872777b16bdca4aad32b1abdc4c52fe843f1c80fbdf992b8

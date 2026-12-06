@@ -1,0 +1,8 @@
+# frozen_string_literal: true
+# Bundler-audit configuration
+# See: https://github.com/rubysec/bundler-audit#configuration
+ignore:
+  # GHSA-8474-xrp6-wh69: Possible DoS vulnerability in Active Support safe_constantize
+  # Fixed in Rails 8.0.5.2+ and 8.1.4.1+, but this gem supports Ruby >= 2.5.0
+  # and Rails 8 requires Ruby 3.2+, so we cannot upgrade without dropping support.
+  - GHSA-8474-xrp6-wh69
