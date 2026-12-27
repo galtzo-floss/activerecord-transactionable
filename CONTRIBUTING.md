@@ -50,17 +50,6 @@ alternate Ruby engines.
 
 Pushes to the default branch continue to run the configured engine workflows.
 
-## OS platform CI branches
-
-Pull requests run Linux workflows by default. macOS workflows are available by
-branch naming convention so ordinary PRs do not spend CI time on second-tier OS
-platforms.
-
-- Use a branch named `macos/*` or `platforms/*` to run macOS workflows for a
-  pull request.
-
-Pushes to the default branch continue to run the configured platform workflows.
-
 ## Executables vs Rake tasks
 
 Executables shipped by dependencies, such as kettle-dev, and stone_checksums, are available
